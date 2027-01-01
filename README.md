@@ -1,5 +1,5 @@
 
-# Olympic Games Analysis using Excel and Power BI-Mini Project
+# Olympic Games Analysis using Excel and Power BI -Mini Project
 
 ## Project Overview
 This project analyses historical Olympic Games data using Microsoft Excel and Power BI. It explores athlete participation, medal distribution, sports and the performance of different countries across Olympic events.
